@@ -1,7 +1,7 @@
 # Relatório do Projeto e Contribuições
 
 **Project:** [@mateusfgomes6452's untitled project](https://github.com/users/mateusfgomes6452/projects/2)  
-**Última atualização:** 20/10/2026 02:19 UTC
+**Última atualização:** 20/10/2026 02:29 UTC
 
 ---
 
@@ -10,7 +10,7 @@
 | Contribuidor | Total de Commits |
 | :--- | :--- |
 | Arthur Dias | 20 |
-| Mateus6452 | 19 |
+| Mateus6452 | 20 |
 | Fabi | 16 |
 | Raul Teotônio Soares Silva | 15 |
 | MATEUS FREITAS GOMES | 5 |
@@ -26,11 +26,13 @@
 ### mateusfgomes6452 (@mateusfgomes6452)
 
  - **Issues atribuídas:** 105
- - **Issues resolvidas:** 104
+ - **Issues resolvidas diretamente:** 105
+ - **Issues encerradas por outros membros:** 0
  - **Issues pendentes:** 1
 
-#### Issues resolvidas
+#### Issues resolvidas diretamente
 
+- [#1 — Integrar Sonarcube](https://github.com/mateusfgomes6452/ProjetoP3/issues/1)
 - [#4 — [Sonar] Replace this use of System.out by a logger.](https://github.com/mateusfgomes6452/ProjetoP3/issues/4)
 - [#9 — [Sonar] Replace this use of System.out by a logger.](https://github.com/mateusfgomes6452/ProjetoP3/issues/9)
 - [#14 — [Sonar] Replace this use of System.out by a logger.](https://github.com/mateusfgomes6452/ProjetoP3/issues/14)
@@ -145,10 +147,11 @@
 ### Fabiane Jennyfer (@FabJMA)
 
  - **Issues atribuídas:** 105
- - **Issues resolvidas:** 103
+ - **Issues resolvidas diretamente:** 103
+ - **Issues encerradas por outros membros:** 0
  - **Issues pendentes:** 2
 
-#### Issues resolvidas
+#### Issues resolvidas diretamente
 
 - [#5 — [Sonar] Replace this use of System.out by a logger.](https://github.com/mateusfgomes6452/ProjetoP3/issues/5)
 - [#10 — [Sonar] Replace this use of System.out by a logger.](https://github.com/mateusfgomes6452/ProjetoP3/issues/10)
@@ -264,10 +267,11 @@
 ### Arthur Machado (@diasmarthur)
 
  - **Issues atribuídas:** 105
- - **Issues resolvidas:** 103
+ - **Issues resolvidas diretamente:** 103
+ - **Issues encerradas por outros membros:** 0
  - **Issues pendentes:** 2
 
-#### Issues resolvidas
+#### Issues resolvidas diretamente
 
 - [#6 — [Sonar] Replace this use of System.out by a logger.](https://github.com/mateusfgomes6452/ProjetoP3/issues/6)
 - [#11 — [Sonar] Replace this use of System.out by a logger.](https://github.com/mateusfgomes6452/ProjetoP3/issues/11)
@@ -383,10 +387,11 @@
 ### Raul Teotônio Soares Silva (@raullteoss)
 
  - **Issues atribuídas:** 105
- - **Issues resolvidas:** 103
+ - **Issues resolvidas diretamente:** 103
+ - **Issues encerradas por outros membros:** 0
  - **Issues pendentes:** 2
 
-#### Issues resolvidas
+#### Issues resolvidas diretamente
 
 - [#7 — [Sonar] Replace this use of System.out by a logger.](https://github.com/mateusfgomes6452/ProjetoP3/issues/7)
 - [#12 — [Sonar] Replace this use of System.out by a logger.](https://github.com/mateusfgomes6452/ProjetoP3/issues/12)
@@ -502,10 +507,11 @@
 ### Marcelo de Oliveira Barbosa (@MarceloOBarbosa)
 
  - **Issues atribuídas:** 105
- - **Issues resolvidas:** 93
+ - **Issues resolvidas diretamente:** 93
+ - **Issues encerradas por outros membros:** 0
  - **Issues pendentes:** 12
 
-#### Issues resolvidas
+#### Issues resolvidas diretamente
 
 - [#8 — [Sonar] Replace this use of System.out by a logger.](https://github.com/mateusfgomes6452/ProjetoP3/issues/8)
 - [#13 — [Sonar] Replace this use of System.out by a logger.](https://github.com/mateusfgomes6452/ProjetoP3/issues/13)
