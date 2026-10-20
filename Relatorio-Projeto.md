@@ -1,15 +1,15 @@
 # Relatório do Projeto e Contribuições
 
 **Project:** [@mateusfgomes6452's untitled project](https://github.com/users/mateusfgomes6452/projects/2)  
-**Última atualização:** 20/10/2026 02:35 UTC
+**Última atualização:** 20/10/2026 03:02 UTC
 
 ---
 
-## Tabela de Commits por Contribuidor (Git)
+## Tabela Geral de Commits (Git)
 
 | Contribuidor | Total de Commits |
 | :--- | :--- |
-| Mateus6452 | 21 |
+| Mateus6452 | 22 |
 | Arthur Dias | 20 |
 | Fabi | 16 |
 | Raul Teotônio Soares Silva | 15 |
@@ -21,10 +21,11 @@
 
 ---
 
-## Detalhamento de Issues por Membro
+## Detalhamento por Membro
 
 ### mateusfgomes6452 (@mateusfgomes6452)
 
+ - **Total de Commits no Git:** 1
  - **Issues atribuídas:** 105
  - **Issues concluídas:** 104
  - **Issues pendentes:** 1
@@ -144,7 +145,8 @@
 
 ### Fabiane Jennyfer (@FabJMA)
 
-⚠️ *Aviso: Este membro não possui commits registrados no repositório.*
+ - **Total de Commits no Git:** 0
+⚠️ *Aviso: Nenhum commit no repositório foi associado ao login/nome deste membro.*
 
  - **Issues atribuídas:** 105
  - **Issues concluídas:** 103
@@ -265,8 +267,7 @@
 
 ### Arthur Machado (@diasmarthur)
 
-⚠️ *Aviso: Este membro não possui commits registrados no repositório.*
-
+ - **Total de Commits no Git:** 20
  - **Issues atribuídas:** 105
  - **Issues concluídas:** 103
  - **Issues pendentes:** 2
@@ -386,6 +387,7 @@
 
 ### Raul Teotônio Soares Silva (@raullteoss)
 
+ - **Total de Commits no Git:** 15
  - **Issues atribuídas:** 105
  - **Issues concluídas:** 103
  - **Issues pendentes:** 2
@@ -505,7 +507,8 @@
 
 ### Marcelo de Oliveira Barbosa (@MarceloOBarbosa)
 
-⚠️ *Aviso: Este membro não possui commits registrados no repositório.*
+ - **Total de Commits no Git:** 0
+⚠️ *Aviso: Nenhum commit no repositório foi associado ao login/nome deste membro.*
 
  - **Issues atribuídas:** 105
  - **Issues concluídas:** 93
