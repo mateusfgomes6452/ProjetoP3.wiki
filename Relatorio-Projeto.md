@@ -1,7 +1,7 @@
 # Relatório do Projeto e Contribuições
 
 **Project:** [@mateusfgomes6452's untitled project](https://github.com/users/mateusfgomes6452/projects/2)  
-**Última atualização:** 20/10/2026 03:02 UTC
+**Última atualização:** 20/10/2026 03:08 UTC
 
 ---
 
@@ -9,7 +9,7 @@
 
 | Contribuidor | Total de Commits |
 | :--- | :--- |
-| Mateus6452 | 22 |
+| Mateus6452 | 23 |
 | Arthur Dias | 20 |
 | Fabi | 16 |
 | Raul Teotônio Soares Silva | 15 |
@@ -145,9 +145,7 @@
 
 ### Fabiane Jennyfer (@FabJMA)
 
- - **Total de Commits no Git:** 0
-⚠️ *Aviso: Nenhum commit no repositório foi associado ao login/nome deste membro.*
-
+ - **Total de Commits no Git:** 1
  - **Issues atribuídas:** 105
  - **Issues concluídas:** 103
  - **Issues pendentes:** 2
@@ -508,7 +506,7 @@
 ### Marcelo de Oliveira Barbosa (@MarceloOBarbosa)
 
  - **Total de Commits no Git:** 0
-⚠️ *Aviso: Nenhum commit no repositório foi associado ao login/nome deste membro.*
+⚠️ *Aviso: Nenhum commit registrado no repositório por este membro.*
 
  - **Issues atribuídas:** 105
  - **Issues concluídas:** 93
