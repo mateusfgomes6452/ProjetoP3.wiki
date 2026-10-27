@@ -1,7 +1,7 @@
 # Relatório do Projeto e Contribuições
 
 **Project:** [@mateusfgomes6452's untitled project](https://github.com/users/mateusfgomes6452/projects/2)  
-**Última atualização:** 27/10/2026 12:14 UTC
+**Última atualização:** 27/10/2026 12:55 UTC
 
 ---
 
@@ -9,12 +9,12 @@
 
 | Contribuidor | Total de Commits |
 | :--- | :--- |
-| Raul Teotônio Soares Silva | 98 |
+| Raul Teotônio Soares Silva | 97 |
 | Mateus6452 | 58 |
 | Fabi | 56 |
-| Arthur Dias | 49 |
+| Arthur Dias | 50 |
 | MATEUS FREITAS GOMES | 5 |
-| ARTHUR DIAS DE MORAIS MACHADO | 3 |
+| ARTHUR DIAS DE MORAIS MACHADO | 4 |
 | Fabiane Jennyfer | 1 |
 | Mateus5218 | 1 |
 | RAUL TEOTONIO SOARES SILVA | 1 |
@@ -314,7 +314,7 @@
 
 ### Arthur Machado (@diasmarthur)
 
- - **Total de Commits no Git:** 49
+ - **Total de Commits no Git:** 50
  - **Issues atribuídas:** 132
  - **Issues concluídas:** 132
  - **Issues pendentes:** 0
@@ -458,7 +458,7 @@
 
 ### Raul Teotônio Soares Silva (@raullteoss)
 
- - **Total de Commits no Git:** 98
+ - **Total de Commits no Git:** 97
  - **Issues atribuídas:** 132
  - **Issues concluídas:** 132
  - **Issues pendentes:** 0
@@ -605,9 +605,9 @@
  - **Total de Commits no Git:** 0
 ⚠️ *Aviso: Nenhum commit registrado no repositório por este membro.*
 
- - **Issues atribuídas:** 131
- - **Issues concluídas:** 114
- - **Issues pendentes:** 17
+ - **Issues atribuídas:** 132
+ - **Issues concluídas:** 124
+ - **Issues pendentes:** 8
 
 #### Issues concluídas
 
@@ -626,13 +626,16 @@
 - [#68 — [Sonar] Replace this use of System.out by a logger.](https://github.com/mateusfgomes6452/ProjetoP3/issues/68)
 - [#73 — [Sonar] Replace this use of System.out by a logger.](https://github.com/mateusfgomes6452/ProjetoP3/issues/73)
 - [#78 — [Sonar] Replace this use of System.out by a logger.](https://github.com/mateusfgomes6452/ProjetoP3/issues/78)
+- [#83 — [Sonar] Refactor this method to reduce its Cognitive Complexity from 33 to the 15 allowed.](https://github.com/mateusfgomes6452/ProjetoP3/issues/83)
 - [#88 — [Sonar] Replace this use of System.out by a logger.](https://github.com/mateusfgomes6452/ProjetoP3/issues/88)
 - [#93 — [Sonar] Replace this use of System.out by a logger.](https://github.com/mateusfgomes6452/ProjetoP3/issues/93)
 - [#98 — [Sonar] Replace this use of System.out by a logger.](https://github.com/mateusfgomes6452/ProjetoP3/issues/98)
 - [#103 — [Sonar] Replace this use of System.out by a logger.](https://github.com/mateusfgomes6452/ProjetoP3/issues/103)
+- [#108 — [Sonar] Refactor this method to reduce its Cognitive Complexity from 27 to the 15 allowed.](https://github.com/mateusfgomes6452/ProjetoP3/issues/108)
 - [#113 — [Sonar] Replace this use of System.out by a logger.](https://github.com/mateusfgomes6452/ProjetoP3/issues/113)
 - [#118 — [Sonar] Replace this use of System.out by a logger.](https://github.com/mateusfgomes6452/ProjetoP3/issues/118)
 - [#123 — [Sonar] Replace this use of System.out by a logger.](https://github.com/mateusfgomes6452/ProjetoP3/issues/123)
+- [#128 — [Sonar] Define a constant instead of duplicating this literal "ID do contrato: " 3 times.](https://github.com/mateusfgomes6452/ProjetoP3/issues/128)
 - [#133 — [Sonar] Replace this use of System.out by a logger.](https://github.com/mateusfgomes6452/ProjetoP3/issues/133)
 - [#138 — [Sonar] Replace this use of System.out by a logger.](https://github.com/mateusfgomes6452/ProjetoP3/issues/138)
 - [#143 — [Sonar] Replace this use of System.out by a logger.](https://github.com/mateusfgomes6452/ProjetoP3/issues/143)
@@ -643,6 +646,7 @@
 - [#168 — [Sonar] Replace this use of System.out by a logger.](https://github.com/mateusfgomes6452/ProjetoP3/issues/168)
 - [#173 — [Sonar] Replace this use of System.out by a logger.](https://github.com/mateusfgomes6452/ProjetoP3/issues/173)
 - [#178 — [Sonar] Replace this use of System.out by a logger.](https://github.com/mateusfgomes6452/ProjetoP3/issues/178)
+- [#183 — [Sonar] Define a constant instead of duplicating this literal "Fornecedor não encontrado" 3 times.](https://github.com/mateusfgomes6452/ProjetoP3/issues/183)
 - [#188 — [Sonar] Replace this use of System.out by a logger.](https://github.com/mateusfgomes6452/ProjetoP3/issues/188)
 - [#193 — [Sonar] Replace this use of System.out by a logger.](https://github.com/mateusfgomes6452/ProjetoP3/issues/193)
 - [#198 — [Sonar] Replace this use of System.out by a logger.](https://github.com/mateusfgomes6452/ProjetoP3/issues/198)
@@ -685,6 +689,7 @@
 - [#383 — [Sonar] Replace this use of System.out by a logger.](https://github.com/mateusfgomes6452/ProjetoP3/issues/383)
 - [#388 — [Sonar] Replace this use of System.out by a logger.](https://github.com/mateusfgomes6452/ProjetoP3/issues/388)
 - [#393 — [Sonar] Replace this use of System.out by a logger.](https://github.com/mateusfgomes6452/ProjetoP3/issues/393)
+- [#398 — [Sonar] Define a constant instead of duplicating this literal "Senha: " 3 times.](https://github.com/mateusfgomes6452/ProjetoP3/issues/398)
 - [#403 — [Sonar] Replace this use of System.out by a logger.](https://github.com/mateusfgomes6452/ProjetoP3/issues/403)
 - [#408 — [Sonar] Replace this use of System.out by a logger.](https://github.com/mateusfgomes6452/ProjetoP3/issues/408)
 - [#413 — [Sonar] Replace this use of System.out by a logger.](https://github.com/mateusfgomes6452/ProjetoP3/issues/413)
@@ -693,6 +698,7 @@
 - [#428 — [Sonar] Replace this use of System.out by a logger.](https://github.com/mateusfgomes6452/ProjetoP3/issues/428)
 - [#433 — [Sonar] Replace this use of System.out by a logger.](https://github.com/mateusfgomes6452/ProjetoP3/issues/433)
 - [#438 — [Sonar] Replace this use of System.out by a logger.](https://github.com/mateusfgomes6452/ProjetoP3/issues/438)
+- [#443 — [Sonar] Add a private constructor to hide the implicit public one.](https://github.com/mateusfgomes6452/ProjetoP3/issues/443)
 - [#448 — [Sonar] Remove this expression which always evaluates to "true"](https://github.com/mateusfgomes6452/ProjetoP3/issues/448)
 - [#453 — [Sonar] Use concise character class syntax '\\d' instead of '[0-9]'.](https://github.com/mateusfgomes6452/ProjetoP3/issues/453)
 - [#458 — [Sonar] Use concise character class syntax '\\d' instead of '[0-9]'.](https://github.com/mateusfgomes6452/ProjetoP3/issues/458)
@@ -710,6 +716,10 @@
 - [#630 — [Sonar] Rename field "cnpj" to prevent any misunderstanding/clash with field "CNPJ".](https://github.com/mateusfgomes6452/ProjetoP3/issues/630)
 - [#635 — [Sonar] Refactor this method to reduce its Cognitive Complexity from 16 to the 15 allowed.](https://github.com/mateusfgomes6452/ProjetoP3/issues/635)
 - [#640 — [Sonar] Replace this usage of 'Stream.collect(Collectors.toList())' with 'Stream.toList()' and ensure that the list is unmodified.](https://github.com/mateusfgomes6452/ProjetoP3/issues/640)
+- [#650 — [Sonar] Make this private field "final", it is never reassigned.](https://github.com/mateusfgomes6452/ProjetoP3/issues/650)
+- [#655 — [Sonar] Make this private field "final", it is never reassigned.](https://github.com/mateusfgomes6452/ProjetoP3/issues/655)
+- [#660 — [Sonar] Make this private field "final", it is never reassigned.](https://github.com/mateusfgomes6452/ProjetoP3/issues/660)
+- [#665 — [Sonar] Make this private field "final", it is never reassigned.](https://github.com/mateusfgomes6452/ProjetoP3/issues/665)
 - [#670 — [Sonar] Make this private field "final", it is never reassigned.](https://github.com/mateusfgomes6452/ProjetoP3/issues/670)
 - [#675 — [Sonar] Make this private field "final", it is never reassigned.](https://github.com/mateusfgomes6452/ProjetoP3/issues/675)
 - [#680 — [Sonar] Make this private field "final", it is never reassigned.](https://github.com/mateusfgomes6452/ProjetoP3/issues/680)
@@ -728,23 +738,14 @@
 
 #### Issues pendentes
 
-- [#83 — [Sonar] Refactor this method to reduce its Cognitive Complexity from 33 to the 15 allowed.](https://github.com/mateusfgomes6452/ProjetoP3/issues/83)
-- [#108 — [Sonar] Refactor this method to reduce its Cognitive Complexity from 27 to the 15 allowed.](https://github.com/mateusfgomes6452/ProjetoP3/issues/108)
-- [#128 — [Sonar] Define a constant instead of duplicating this literal "ID do contrato: " 3 times.](https://github.com/mateusfgomes6452/ProjetoP3/issues/128)
-- [#183 — [Sonar] Define a constant instead of duplicating this literal "Fornecedor não encontrado" 3 times.](https://github.com/mateusfgomes6452/ProjetoP3/issues/183)
-- [#398 — [Sonar] Define a constant instead of duplicating this literal "Senha: " 3 times.](https://github.com/mateusfgomes6452/ProjetoP3/issues/398)
-- [#443 — [Sonar] Add a private constructor to hide the implicit public one.](https://github.com/mateusfgomes6452/ProjetoP3/issues/443)
 - [#473 — [Sonar] Replace this use of System.out by a logger.](https://github.com/mateusfgomes6452/ProjetoP3/issues/473)
 - [#503 — [Sonar] Constructor has 8 parameters, which is greater than 7 authorized.](https://github.com/mateusfgomes6452/ProjetoP3/issues/503)
 - [#518 — [Sonar] Replace this use of System.out by a logger.](https://github.com/mateusfgomes6452/ProjetoP3/issues/518)
 - [#645 — [Sonar] Define a constant instead of duplicating this literal "filter-active" 3 times.](https://github.com/mateusfgomes6452/ProjetoP3/issues/645)
-- [#650 — [Sonar] Make this private field "final", it is never reassigned.](https://github.com/mateusfgomes6452/ProjetoP3/issues/650)
-- [#655 — [Sonar] Make this private field "final", it is never reassigned.](https://github.com/mateusfgomes6452/ProjetoP3/issues/655)
-- [#660 — [Sonar] Make this private field "final", it is never reassigned.](https://github.com/mateusfgomes6452/ProjetoP3/issues/660)
-- [#665 — [Sonar] Make this private field "final", it is never reassigned.](https://github.com/mateusfgomes6452/ProjetoP3/issues/665)
 - [#748 — [Sonar] Define a constant instead of duplicating this literal "categoria" 3 times.](https://github.com/mateusfgomes6452/ProjetoP3/issues/748)
 - [#783 — [Sonar] Refactor this method to reduce its Cognitive Complexity from 16 to the 15 allowed.](https://github.com/mateusfgomes6452/ProjetoP3/issues/783)
 - [#788 — [Sonar] Make this final field static too.](https://github.com/mateusfgomes6452/ProjetoP3/issues/788)
+- [#803 — [Sonar] Remove duplicates in this character class.](https://github.com/mateusfgomes6452/ProjetoP3/issues/803)
 
 ---
 
