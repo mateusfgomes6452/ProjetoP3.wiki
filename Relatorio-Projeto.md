@@ -1,7 +1,7 @@
 # Relatório do Projeto e Contribuições
 
 **Project:** [@mateusfgomes6452's untitled project](https://github.com/users/mateusfgomes6452/projects/2)  
-**Última atualização:** 27/10/2026 09:38 UTC
+**Última atualização:** 27/10/2026 10:03 UTC
 
 ---
 
@@ -10,9 +10,9 @@
 | Contribuidor | Total de Commits |
 | :--- | :--- |
 | Raul Teotônio Soares Silva | 94 |
-| Mateus6452 | 57 |
+| Mateus6452 | 58 |
 | Fabi | 54 |
-| Arthur Dias | 46 |
+| Arthur Dias | 47 |
 | MATEUS FREITAS GOMES | 5 |
 | ARTHUR DIAS DE MORAIS MACHADO | 3 |
 | Mateus5218 | 1 |
@@ -26,9 +26,9 @@
 ### mateusfgomes6452 (@mateusfgomes6452)
 
  - **Total de Commits no Git:** 1
- - **Issues atribuídas:** 130
- - **Issues concluídas:** 114
- - **Issues pendentes:** 16
+ - **Issues atribuídas:** 132
+ - **Issues concluídas:** 130
+ - **Issues pendentes:** 2
 
 #### Issues concluídas
 
@@ -140,15 +140,6 @@
 - [#626 — [Sonar] Rename method "todos" to prevent any misunderstanding/clash with field "TODOS".](https://github.com/mateusfgomes6452/ProjetoP3/issues/626)
 - [#631 — [Sonar] Declare "razao" and all following declarations on a separate line.](https://github.com/mateusfgomes6452/ProjetoP3/issues/631)
 - [#636 — [Sonar] Lambda should be used to defer string concatenation.](https://github.com/mateusfgomes6452/ProjetoP3/issues/636)
-- [#721 — [Sonar] Make this private field "final", it is never reassigned.](https://github.com/mateusfgomes6452/ProjetoP3/issues/721)
-- [#730 — [Sonar] Rename field "cnpj" to prevent any misunderstanding/clash with field "CNPJ".](https://github.com/mateusfgomes6452/ProjetoP3/issues/730)
-- [#735 — [Sonar] File path "/home/runner/work/ProjetoP3/ProjetoP3/src/main/java/apresentacao/navegacao" should match package name "apresentacao.controllers". Move the file or change the package name.](https://github.com/mateusfgomes6452/ProjetoP3/issues/735)
-- [#749 — [Sonar] Remove this unused import 'entidades.Fornecedor'.](https://github.com/mateusfgomes6452/ProjetoP3/issues/749)
-- [#754 — [Sonar] Remove this unused import 'javafx.scene.control.Alert'.](https://github.com/mateusfgomes6452/ProjetoP3/issues/754)
-- [#759 — [Sonar] Remove this assignment of "instancia".](https://github.com/mateusfgomes6452/ProjetoP3/issues/759)
-
-#### Issues pendentes
-
 - [#641 — [Sonar] Explicitly specify the time zone by passing a ZoneId or a Clock to the .now() method.](https://github.com/mateusfgomes6452/ProjetoP3/issues/641)
 - [#646 — [Sonar] Explicitly specify the time zone by passing a ZoneId or a Clock to the .now() method.](https://github.com/mateusfgomes6452/ProjetoP3/issues/646)
 - [#651 — [Sonar] Make this private field "final", it is never reassigned.](https://github.com/mateusfgomes6452/ProjetoP3/issues/651)
@@ -165,15 +156,26 @@
 - [#706 — [Sonar] Make this private field "final", it is never reassigned.](https://github.com/mateusfgomes6452/ProjetoP3/issues/706)
 - [#711 — [Sonar] Make this private field "final", it is never reassigned.](https://github.com/mateusfgomes6452/ProjetoP3/issues/711)
 - [#716 — [Sonar] Make this private field "final", it is never reassigned.](https://github.com/mateusfgomes6452/ProjetoP3/issues/716)
+- [#721 — [Sonar] Make this private field "final", it is never reassigned.](https://github.com/mateusfgomes6452/ProjetoP3/issues/721)
+- [#730 — [Sonar] Rename field "cnpj" to prevent any misunderstanding/clash with field "CNPJ".](https://github.com/mateusfgomes6452/ProjetoP3/issues/730)
+- [#735 — [Sonar] File path "/home/runner/work/ProjetoP3/ProjetoP3/src/main/java/apresentacao/navegacao" should match package name "apresentacao.controllers". Move the file or change the package name.](https://github.com/mateusfgomes6452/ProjetoP3/issues/735)
+- [#749 — [Sonar] Remove this unused import 'entidades.Fornecedor'.](https://github.com/mateusfgomes6452/ProjetoP3/issues/749)
+- [#754 — [Sonar] Remove this unused import 'javafx.scene.control.Alert'.](https://github.com/mateusfgomes6452/ProjetoP3/issues/754)
+- [#759 — [Sonar] Remove this assignment of "instancia".](https://github.com/mateusfgomes6452/ProjetoP3/issues/759)
+
+#### Issues pendentes
+
+- [#784 — [Sonar] Explicitly specify the time zone by passing a ZoneId or a Clock to the .now() method.](https://github.com/mateusfgomes6452/ProjetoP3/issues/784)
+- [#789 — [Sonar] Make this final field static too.](https://github.com/mateusfgomes6452/ProjetoP3/issues/789)
 
 ---
 
 ### Fabiane Jennyfer (@FabJMA)
 
  - **Total de Commits no Git:** 1
- - **Issues atribuídas:** 130
- - **Issues concluídas:** 113
- - **Issues pendentes:** 17
+ - **Issues atribuídas:** 132
+ - **Issues concluídas:** 130
+ - **Issues pendentes:** 2
 
 #### Issues concluídas
 
@@ -279,22 +281,13 @@
 - [#500 — [Sonar] Replace this use of System.out by a logger.](https://github.com/mateusfgomes6452/ProjetoP3/issues/500)
 - [#505 — [Sonar] Replace this if-then-else statement by a single return statement.](https://github.com/mateusfgomes6452/ProjetoP3/issues/505)
 - [#510 — [Sonar] Replace this instanceof check and cast with 'instanceof Cliente cliente'](https://github.com/mateusfgomes6452/ProjetoP3/issues/510)
+- [#515 — [Sonar] Replace this use of System.out by a logger.](https://github.com/mateusfgomes6452/ProjetoP3/issues/515)
 - [#554 — [Sonar] Rename this field "MensagemIdCategoria" to match the regular expression '^[a-z][a-zA-Z0-9]*$'.](https://github.com/mateusfgomes6452/ProjetoP3/issues/554)
 - [#583 — [Sonar] Use a stream instead of this loop.](https://github.com/mateusfgomes6452/ProjetoP3/issues/583)
 - [#627 — [Sonar] Rename method "ativos" to prevent any misunderstanding/clash with field "ATIVOS".](https://github.com/mateusfgomes6452/ProjetoP3/issues/627)
 - [#632 — [Sonar] Declare "lblAtivos" and all following declarations on a separate line.](https://github.com/mateusfgomes6452/ProjetoP3/issues/632)
-- [#642 — [Sonar] Replace this lambda with method reference 'Cliente.class::isInstance'.](https://github.com/mateusfgomes6452/ProjetoP3/issues/642)
-- [#722 — [Sonar] Make this private field "final", it is never reassigned.](https://github.com/mateusfgomes6452/ProjetoP3/issues/722)
-- [#731 — [Sonar] Make this final field static too.](https://github.com/mateusfgomes6452/ProjetoP3/issues/731)
-- [#736 — [Sonar] File path "/home/runner/work/ProjetoP3/ProjetoP3/src/main/java/apresentacao/util" should match package name "apresentacao.controllers". Move the file or change the package name.](https://github.com/mateusfgomes6452/ProjetoP3/issues/736)
-- [#750 — [Sonar] Remove this unused import 'java.util.Locale'.](https://github.com/mateusfgomes6452/ProjetoP3/issues/750)
-- [#755 — [Sonar] Reduce the total number of break and continue statements in this loop to use at most one.](https://github.com/mateusfgomes6452/ProjetoP3/issues/755)
-- [#760 — [Sonar] Refactor this method to reduce its Cognitive Complexity from 16 to the 15 allowed.](https://github.com/mateusfgomes6452/ProjetoP3/issues/760)
-
-#### Issues pendentes
-
-- [#515 — [Sonar] Replace this use of System.out by a logger.](https://github.com/mateusfgomes6452/ProjetoP3/issues/515)
 - [#637 — [Sonar] Explicitly specify the time zone by passing a ZoneId or a Clock to the .now() method.](https://github.com/mateusfgomes6452/ProjetoP3/issues/637)
+- [#642 — [Sonar] Replace this lambda with method reference 'Cliente.class::isInstance'.](https://github.com/mateusfgomes6452/ProjetoP3/issues/642)
 - [#647 — [Sonar] Make this private field "final", it is never reassigned.](https://github.com/mateusfgomes6452/ProjetoP3/issues/647)
 - [#652 — [Sonar] Make this private field "final", it is never reassigned.](https://github.com/mateusfgomes6452/ProjetoP3/issues/652)
 - [#657 — [Sonar] Make this private field "final", it is never reassigned.](https://github.com/mateusfgomes6452/ProjetoP3/issues/657)
@@ -310,15 +303,26 @@
 - [#707 — [Sonar] Make this private field "final", it is never reassigned.](https://github.com/mateusfgomes6452/ProjetoP3/issues/707)
 - [#712 — [Sonar] Make this private field "final", it is never reassigned.](https://github.com/mateusfgomes6452/ProjetoP3/issues/712)
 - [#717 — [Sonar] Make this private field "final", it is never reassigned.](https://github.com/mateusfgomes6452/ProjetoP3/issues/717)
+- [#722 — [Sonar] Make this private field "final", it is never reassigned.](https://github.com/mateusfgomes6452/ProjetoP3/issues/722)
+- [#731 — [Sonar] Make this final field static too.](https://github.com/mateusfgomes6452/ProjetoP3/issues/731)
+- [#736 — [Sonar] File path "/home/runner/work/ProjetoP3/ProjetoP3/src/main/java/apresentacao/util" should match package name "apresentacao.controllers". Move the file or change the package name.](https://github.com/mateusfgomes6452/ProjetoP3/issues/736)
+- [#750 — [Sonar] Remove this unused import 'java.util.Locale'.](https://github.com/mateusfgomes6452/ProjetoP3/issues/750)
+- [#755 — [Sonar] Reduce the total number of break and continue statements in this loop to use at most one.](https://github.com/mateusfgomes6452/ProjetoP3/issues/755)
+- [#760 — [Sonar] Refactor this method to reduce its Cognitive Complexity from 16 to the 15 allowed.](https://github.com/mateusfgomes6452/ProjetoP3/issues/760)
+
+#### Issues pendentes
+
+- [#785 — [Sonar] Define a constant instead of duplicating this literal "filter-active" 3 times.](https://github.com/mateusfgomes6452/ProjetoP3/issues/785)
+- [#790 — [Sonar] Remove this unused import 'facade.SistemaFacade'.](https://github.com/mateusfgomes6452/ProjetoP3/issues/790)
 
 ---
 
 ### Arthur Machado (@diasmarthur)
 
- - **Total de Commits no Git:** 46
- - **Issues atribuídas:** 129
- - **Issues concluídas:** 115
- - **Issues pendentes:** 14
+ - **Total de Commits no Git:** 47
+ - **Issues atribuídas:** 131
+ - **Issues concluídas:** 129
+ - **Issues pendentes:** 2
 
 #### Issues concluídas
 
@@ -431,15 +435,6 @@
 - [#633 — [Sonar] Declare "lblNomeUsuario" and all following declarations on a separate line.](https://github.com/mateusfgomes6452/ProjetoP3/issues/633)
 - [#638 — [Sonar] Define a constant instead of duplicating this literal "input-invalido" 3 times.](https://github.com/mateusfgomes6452/ProjetoP3/issues/638)
 - [#643 — [Sonar] Replace this usage of 'Stream.collect(Collectors.toList())' with 'Stream.toList()' and ensure that the list is unmodified.](https://github.com/mateusfgomes6452/ProjetoP3/issues/643)
-- [#718 — [Sonar] Make this private field "final", it is never reassigned.](https://github.com/mateusfgomes6452/ProjetoP3/issues/718)
-- [#723 — [Sonar] Make this private field "final", it is never reassigned.](https://github.com/mateusfgomes6452/ProjetoP3/issues/723)
-- [#732 — [Sonar] File path "/home/runner/work/ProjetoP3/ProjetoP3/src/main/java/apresentacao/base" should match package name "apresentacao.controllers". Move the file or change the package name.](https://github.com/mateusfgomes6452/ProjetoP3/issues/732)
-- [#737 — [Sonar] File path "/home/runner/work/ProjetoP3/ProjetoP3/src/main/java/apresentacao/util" should match package name "apresentacao.controllers". Move the file or change the package name.](https://github.com/mateusfgomes6452/ProjetoP3/issues/737)
-- [#751 — [Sonar] Remove this unused "navegacao" private field.](https://github.com/mateusfgomes6452/ProjetoP3/issues/751)
-- [#756 — [Sonar] Update this logger to use "Navegacao.class".](https://github.com/mateusfgomes6452/ProjetoP3/issues/756)
-
-#### Issues pendentes
-
 - [#648 — [Sonar] Make this private field "final", it is never reassigned.](https://github.com/mateusfgomes6452/ProjetoP3/issues/648)
 - [#653 — [Sonar] Make this private field "final", it is never reassigned.](https://github.com/mateusfgomes6452/ProjetoP3/issues/653)
 - [#658 — [Sonar] Make this private field "final", it is never reassigned.](https://github.com/mateusfgomes6452/ProjetoP3/issues/658)
@@ -454,15 +449,26 @@
 - [#703 — [Sonar] Make this private field "final", it is never reassigned.](https://github.com/mateusfgomes6452/ProjetoP3/issues/703)
 - [#708 — [Sonar] Make this private field "final", it is never reassigned.](https://github.com/mateusfgomes6452/ProjetoP3/issues/708)
 - [#713 — [Sonar] Make this private field "final", it is never reassigned.](https://github.com/mateusfgomes6452/ProjetoP3/issues/713)
+- [#718 — [Sonar] Make this private field "final", it is never reassigned.](https://github.com/mateusfgomes6452/ProjetoP3/issues/718)
+- [#723 — [Sonar] Make this private field "final", it is never reassigned.](https://github.com/mateusfgomes6452/ProjetoP3/issues/723)
+- [#732 — [Sonar] File path "/home/runner/work/ProjetoP3/ProjetoP3/src/main/java/apresentacao/base" should match package name "apresentacao.controllers". Move the file or change the package name.](https://github.com/mateusfgomes6452/ProjetoP3/issues/732)
+- [#737 — [Sonar] File path "/home/runner/work/ProjetoP3/ProjetoP3/src/main/java/apresentacao/util" should match package name "apresentacao.controllers". Move the file or change the package name.](https://github.com/mateusfgomes6452/ProjetoP3/issues/737)
+- [#751 — [Sonar] Remove this unused "navegacao" private field.](https://github.com/mateusfgomes6452/ProjetoP3/issues/751)
+- [#756 — [Sonar] Update this logger to use "Navegacao.class".](https://github.com/mateusfgomes6452/ProjetoP3/issues/756)
+
+#### Issues pendentes
+
+- [#781 — [Sonar] Refactor this method to reduce its Cognitive Complexity from 21 to the 15 allowed.](https://github.com/mateusfgomes6452/ProjetoP3/issues/781)
+- [#786 — [Sonar] Make this final field static too.](https://github.com/mateusfgomes6452/ProjetoP3/issues/786)
 
 ---
 
 ### Raul Teotônio Soares Silva (@raullteoss)
 
  - **Total de Commits no Git:** 94
- - **Issues atribuídas:** 129
+ - **Issues atribuídas:** 131
  - **Issues concluídas:** 129
- - **Issues pendentes:** 0
+ - **Issues pendentes:** 2
 
 #### Issues concluídas
 
@@ -596,6 +602,11 @@
 - [#752 — [Sonar] Remove this duplicated import.](https://github.com/mateusfgomes6452/ProjetoP3/issues/752)
 - [#757 — [Sonar] Remove this unused "sistema" local variable.](https://github.com/mateusfgomes6452/ProjetoP3/issues/757)
 
+#### Issues pendentes
+
+- [#782 — [Sonar] Refactor this method to reduce its Cognitive Complexity from 17 to the 15 allowed.](https://github.com/mateusfgomes6452/ProjetoP3/issues/782)
+- [#787 — [Sonar] Make this final field static too.](https://github.com/mateusfgomes6452/ProjetoP3/issues/787)
+
 ---
 
 ### Marcelo de Oliveira Barbosa (@MarceloOBarbosa)
@@ -603,9 +614,9 @@
  - **Total de Commits no Git:** 0
 ⚠️ *Aviso: Nenhum commit registrado no repositório por este membro.*
 
- - **Issues atribuídas:** 129
- - **Issues concluídas:** 104
- - **Issues pendentes:** 25
+ - **Issues atribuídas:** 131
+ - **Issues concluídas:** 114
+ - **Issues pendentes:** 17
 
 #### Issues concluídas
 
@@ -708,6 +719,16 @@
 - [#630 — [Sonar] Rename field "cnpj" to prevent any misunderstanding/clash with field "CNPJ".](https://github.com/mateusfgomes6452/ProjetoP3/issues/630)
 - [#635 — [Sonar] Refactor this method to reduce its Cognitive Complexity from 16 to the 15 allowed.](https://github.com/mateusfgomes6452/ProjetoP3/issues/635)
 - [#640 — [Sonar] Replace this usage of 'Stream.collect(Collectors.toList())' with 'Stream.toList()' and ensure that the list is unmodified.](https://github.com/mateusfgomes6452/ProjetoP3/issues/640)
+- [#670 — [Sonar] Make this private field "final", it is never reassigned.](https://github.com/mateusfgomes6452/ProjetoP3/issues/670)
+- [#675 — [Sonar] Make this private field "final", it is never reassigned.](https://github.com/mateusfgomes6452/ProjetoP3/issues/675)
+- [#680 — [Sonar] Make this private field "final", it is never reassigned.](https://github.com/mateusfgomes6452/ProjetoP3/issues/680)
+- [#685 — [Sonar] Make this private field "final", it is never reassigned.](https://github.com/mateusfgomes6452/ProjetoP3/issues/685)
+- [#690 — [Sonar] Make this private field "final", it is never reassigned.](https://github.com/mateusfgomes6452/ProjetoP3/issues/690)
+- [#695 — [Sonar] Make this private field "final", it is never reassigned.](https://github.com/mateusfgomes6452/ProjetoP3/issues/695)
+- [#700 — [Sonar] Make this private field "final", it is never reassigned.](https://github.com/mateusfgomes6452/ProjetoP3/issues/700)
+- [#705 — [Sonar] Make this private field "final", it is never reassigned.](https://github.com/mateusfgomes6452/ProjetoP3/issues/705)
+- [#710 — [Sonar] Make this private field "final", it is never reassigned.](https://github.com/mateusfgomes6452/ProjetoP3/issues/710)
+- [#715 — [Sonar] Make this private field "final", it is never reassigned.](https://github.com/mateusfgomes6452/ProjetoP3/issues/715)
 - [#720 — [Sonar] Make this private field "final", it is never reassigned.](https://github.com/mateusfgomes6452/ProjetoP3/issues/720)
 - [#725 — [Sonar] Make this private field "final", it is never reassigned.](https://github.com/mateusfgomes6452/ProjetoP3/issues/725)
 - [#734 — [Sonar] Remove this unused import 'java.util.stream.Collectors'.](https://github.com/mateusfgomes6452/ProjetoP3/issues/734)
@@ -730,17 +751,9 @@
 - [#655 — [Sonar] Make this private field "final", it is never reassigned.](https://github.com/mateusfgomes6452/ProjetoP3/issues/655)
 - [#660 — [Sonar] Make this private field "final", it is never reassigned.](https://github.com/mateusfgomes6452/ProjetoP3/issues/660)
 - [#665 — [Sonar] Make this private field "final", it is never reassigned.](https://github.com/mateusfgomes6452/ProjetoP3/issues/665)
-- [#670 — [Sonar] Make this private field "final", it is never reassigned.](https://github.com/mateusfgomes6452/ProjetoP3/issues/670)
-- [#675 — [Sonar] Make this private field "final", it is never reassigned.](https://github.com/mateusfgomes6452/ProjetoP3/issues/675)
-- [#680 — [Sonar] Make this private field "final", it is never reassigned.](https://github.com/mateusfgomes6452/ProjetoP3/issues/680)
-- [#685 — [Sonar] Make this private field "final", it is never reassigned.](https://github.com/mateusfgomes6452/ProjetoP3/issues/685)
-- [#690 — [Sonar] Make this private field "final", it is never reassigned.](https://github.com/mateusfgomes6452/ProjetoP3/issues/690)
-- [#695 — [Sonar] Make this private field "final", it is never reassigned.](https://github.com/mateusfgomes6452/ProjetoP3/issues/695)
-- [#700 — [Sonar] Make this private field "final", it is never reassigned.](https://github.com/mateusfgomes6452/ProjetoP3/issues/700)
-- [#705 — [Sonar] Make this private field "final", it is never reassigned.](https://github.com/mateusfgomes6452/ProjetoP3/issues/705)
-- [#710 — [Sonar] Make this private field "final", it is never reassigned.](https://github.com/mateusfgomes6452/ProjetoP3/issues/710)
-- [#715 — [Sonar] Make this private field "final", it is never reassigned.](https://github.com/mateusfgomes6452/ProjetoP3/issues/715)
 - [#748 — [Sonar] Define a constant instead of duplicating this literal "categoria" 3 times.](https://github.com/mateusfgomes6452/ProjetoP3/issues/748)
+- [#783 — [Sonar] Refactor this method to reduce its Cognitive Complexity from 16 to the 15 allowed.](https://github.com/mateusfgomes6452/ProjetoP3/issues/783)
+- [#788 — [Sonar] Make this final field static too.](https://github.com/mateusfgomes6452/ProjetoP3/issues/788)
 
 ---
 
