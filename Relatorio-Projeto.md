@@ -1,7 +1,7 @@
 # Relatório do Projeto e Contribuições
 
 **Project:** [@mateusfgomes6452's untitled project](https://github.com/users/mateusfgomes6452/projects/2)  
-**Última atualização:** 27/10/2026 01:31 UTC
+**Última atualização:** 27/10/2026 01:33 UTC
 
 ---
 
@@ -9,7 +9,7 @@
 
 | Contribuidor | Total de Commits |
 | :--- | :--- |
-| Raul Teotônio Soares Silva | 64 |
+| Raul Teotônio Soares Silva | 65 |
 | Fabi | 52 |
 | Arthur Dias | 40 |
 | Mateus6452 | 22 |
@@ -27,8 +27,8 @@
 
  - **Total de Commits no Git:** 1
  - **Issues atribuídas:** 127
- - **Issues concluídas:** 106
- - **Issues pendentes:** 21
+ - **Issues concluídas:** 107
+ - **Issues pendentes:** 20
 
 #### Issues concluídas
 
@@ -138,6 +138,7 @@
 - [#519 — [Sonar] Remove this unused import 'org.junit.jupiter.api.Assertions.assertEquals'.](https://github.com/mateusfgomes6452/ProjetoP3/issues/519)
 - [#581 — [Sonar] Use a stream instead of this loop.](https://github.com/mateusfgomes6452/ProjetoP3/issues/581)
 - [#631 — [Sonar] Declare "razao" and all following declarations on a separate line.](https://github.com/mateusfgomes6452/ProjetoP3/issues/631)
+- [#735 — [Sonar] File path "/home/runner/work/ProjetoP3/ProjetoP3/src/main/java/apresentacao/navegacao" should match package name "apresentacao.controllers". Move the file or change the package name.](https://github.com/mateusfgomes6452/ProjetoP3/issues/735)
 
 #### Issues pendentes
 
@@ -161,7 +162,6 @@
 - [#716 — [Sonar] Make this private field "final", it is never reassigned.](https://github.com/mateusfgomes6452/ProjetoP3/issues/716)
 - [#721 — [Sonar] Make this private field "final", it is never reassigned.](https://github.com/mateusfgomes6452/ProjetoP3/issues/721)
 - [#730 — [Sonar] Rename field "cnpj" to prevent any misunderstanding/clash with field "CNPJ".](https://github.com/mateusfgomes6452/ProjetoP3/issues/730)
-- [#735 — [Sonar] File path "/home/runner/work/ProjetoP3/ProjetoP3/src/main/java/apresentacao/navegacao" should match package name "apresentacao.controllers". Move the file or change the package name.](https://github.com/mateusfgomes6452/ProjetoP3/issues/735)
 
 ---
 
@@ -451,7 +451,7 @@
 
 ### Raul Teotônio Soares Silva (@raullteoss)
 
- - **Total de Commits no Git:** 64
+ - **Total de Commits no Git:** 65
  - **Issues atribuídas:** 127
  - **Issues concluídas:** 125
  - **Issues pendentes:** 2
@@ -597,8 +597,8 @@
 ⚠️ *Aviso: Nenhum commit registrado no repositório por este membro.*
 
  - **Issues atribuídas:** 126
- - **Issues concluídas:** 99
- - **Issues pendentes:** 27
+ - **Issues concluídas:** 100
+ - **Issues pendentes:** 26
 
 #### Issues concluídas
 
@@ -701,6 +701,7 @@
 - [#630 — [Sonar] Rename field "cnpj" to prevent any misunderstanding/clash with field "CNPJ".](https://github.com/mateusfgomes6452/ProjetoP3/issues/630)
 - [#640 — [Sonar] Replace this usage of 'Stream.collect(Collectors.toList())' with 'Stream.toList()' and ensure that the list is unmodified.](https://github.com/mateusfgomes6452/ProjetoP3/issues/640)
 - [#725 — [Sonar] Make this private field "final", it is never reassigned.](https://github.com/mateusfgomes6452/ProjetoP3/issues/725)
+- [#734 — [Sonar] Remove this unused import 'java.util.stream.Collectors'.](https://github.com/mateusfgomes6452/ProjetoP3/issues/734)
 
 #### Issues pendentes
 
@@ -730,7 +731,6 @@
 - [#710 — [Sonar] Make this private field "final", it is never reassigned.](https://github.com/mateusfgomes6452/ProjetoP3/issues/710)
 - [#715 — [Sonar] Make this private field "final", it is never reassigned.](https://github.com/mateusfgomes6452/ProjetoP3/issues/715)
 - [#720 — [Sonar] Make this private field "final", it is never reassigned.](https://github.com/mateusfgomes6452/ProjetoP3/issues/720)
-- [#734 — [Sonar] Remove this unused import 'java.util.stream.Collectors'.](https://github.com/mateusfgomes6452/ProjetoP3/issues/734)
 
 ---
 
