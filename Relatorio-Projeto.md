@@ -1,7 +1,7 @@
 # Relatório do Projeto e Contribuições
 
 **Project:** [@mateusfgomes6452's untitled project](https://github.com/users/mateusfgomes6452/projects/2)  
-**Última atualização:** 27/10/2026 10:11 UTC
+**Última atualização:** 27/10/2026 10:25 UTC
 
 ---
 
@@ -12,7 +12,7 @@
 | Raul Teotônio Soares Silva | 94 |
 | Mateus6452 | 58 |
 | Fabi | 54 |
-| Arthur Dias | 47 |
+| Arthur Dias | 49 |
 | MATEUS FREITAS GOMES | 5 |
 | ARTHUR DIAS DE MORAIS MACHADO | 3 |
 | Mateus5218 | 1 |
@@ -27,8 +27,8 @@
 
  - **Total de Commits no Git:** 1
  - **Issues atribuídas:** 132
- - **Issues concluídas:** 130
- - **Issues pendentes:** 2
+ - **Issues concluídas:** 132
+ - **Issues pendentes:** 0
 
 #### Issues concluídas
 
@@ -162,9 +162,6 @@
 - [#749 — [Sonar] Remove this unused import 'entidades.Fornecedor'.](https://github.com/mateusfgomes6452/ProjetoP3/issues/749)
 - [#754 — [Sonar] Remove this unused import 'javafx.scene.control.Alert'.](https://github.com/mateusfgomes6452/ProjetoP3/issues/754)
 - [#759 — [Sonar] Remove this assignment of "instancia".](https://github.com/mateusfgomes6452/ProjetoP3/issues/759)
-
-#### Issues pendentes
-
 - [#784 — [Sonar] Explicitly specify the time zone by passing a ZoneId or a Clock to the .now() method.](https://github.com/mateusfgomes6452/ProjetoP3/issues/784)
 - [#789 — [Sonar] Make this final field static too.](https://github.com/mateusfgomes6452/ProjetoP3/issues/789)
 
@@ -174,8 +171,8 @@
 
  - **Total de Commits no Git:** 1
  - **Issues atribuídas:** 132
- - **Issues concluídas:** 130
- - **Issues pendentes:** 2
+ - **Issues concluídas:** 132
+ - **Issues pendentes:** 0
 
 #### Issues concluídas
 
@@ -309,9 +306,6 @@
 - [#750 — [Sonar] Remove this unused import 'java.util.Locale'.](https://github.com/mateusfgomes6452/ProjetoP3/issues/750)
 - [#755 — [Sonar] Reduce the total number of break and continue statements in this loop to use at most one.](https://github.com/mateusfgomes6452/ProjetoP3/issues/755)
 - [#760 — [Sonar] Refactor this method to reduce its Cognitive Complexity from 16 to the 15 allowed.](https://github.com/mateusfgomes6452/ProjetoP3/issues/760)
-
-#### Issues pendentes
-
 - [#785 — [Sonar] Define a constant instead of duplicating this literal "filter-active" 3 times.](https://github.com/mateusfgomes6452/ProjetoP3/issues/785)
 - [#790 — [Sonar] Remove this unused import 'facade.SistemaFacade'.](https://github.com/mateusfgomes6452/ProjetoP3/issues/790)
 
@@ -319,9 +313,9 @@
 
 ### Arthur Machado (@diasmarthur)
 
- - **Total de Commits no Git:** 47
- - **Issues atribuídas:** 131
- - **Issues concluídas:** 129
+ - **Total de Commits no Git:** 49
+ - **Issues atribuídas:** 132
+ - **Issues concluídas:** 130
  - **Issues pendentes:** 2
 
 #### Issues concluídas
@@ -455,20 +449,21 @@
 - [#737 — [Sonar] File path "/home/runner/work/ProjetoP3/ProjetoP3/src/main/java/apresentacao/util" should match package name "apresentacao.controllers". Move the file or change the package name.](https://github.com/mateusfgomes6452/ProjetoP3/issues/737)
 - [#751 — [Sonar] Remove this unused "navegacao" private field.](https://github.com/mateusfgomes6452/ProjetoP3/issues/751)
 - [#756 — [Sonar] Update this logger to use "Navegacao.class".](https://github.com/mateusfgomes6452/ProjetoP3/issues/756)
+- [#786 — [Sonar] Make this final field static too.](https://github.com/mateusfgomes6452/ProjetoP3/issues/786)
 
 #### Issues pendentes
 
 - [#781 — [Sonar] Refactor this method to reduce its Cognitive Complexity from 21 to the 15 allowed.](https://github.com/mateusfgomes6452/ProjetoP3/issues/781)
-- [#786 — [Sonar] Make this final field static too.](https://github.com/mateusfgomes6452/ProjetoP3/issues/786)
+- [#794 — [Sonar] Remove this unused private "cadastrarNovoUsuario" method.](https://github.com/mateusfgomes6452/ProjetoP3/issues/794)
 
 ---
 
 ### Raul Teotônio Soares Silva (@raullteoss)
 
  - **Total de Commits no Git:** 94
- - **Issues atribuídas:** 131
- - **Issues concluídas:** 129
- - **Issues pendentes:** 2
+ - **Issues atribuídas:** 132
+ - **Issues concluídas:** 131
+ - **Issues pendentes:** 1
 
 #### Issues concluídas
 
@@ -601,11 +596,12 @@
 - [#738 — [Sonar] File path "/home/runner/work/ProjetoP3/ProjetoP3/src/main/java/apresentacao/util" should match package name "apresentacao.controllers". Move the file or change the package name.](https://github.com/mateusfgomes6452/ProjetoP3/issues/738)
 - [#752 — [Sonar] Remove this duplicated import.](https://github.com/mateusfgomes6452/ProjetoP3/issues/752)
 - [#757 — [Sonar] Remove this unused "sistema" local variable.](https://github.com/mateusfgomes6452/ProjetoP3/issues/757)
+- [#782 — [Sonar] Refactor this method to reduce its Cognitive Complexity from 17 to the 15 allowed.](https://github.com/mateusfgomes6452/ProjetoP3/issues/782)
+- [#787 — [Sonar] Make this final field static too.](https://github.com/mateusfgomes6452/ProjetoP3/issues/787)
 
 #### Issues pendentes
 
-- [#782 — [Sonar] Refactor this method to reduce its Cognitive Complexity from 17 to the 15 allowed.](https://github.com/mateusfgomes6452/ProjetoP3/issues/782)
-- [#787 — [Sonar] Make this final field static too.](https://github.com/mateusfgomes6452/ProjetoP3/issues/787)
+- [#795 — [Sonar] Remove this unused private "atualizarUsuarioExistente" method.](https://github.com/mateusfgomes6452/ProjetoP3/issues/795)
 
 ---
 
