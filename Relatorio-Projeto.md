@@ -1,7 +1,7 @@
 # Relatório do Projeto e Contribuições
 
 **Project:** [@mateusfgomes6452's untitled project](https://github.com/users/mateusfgomes6452/projects/2)  
-**Última atualização:** 27/10/2026 13:47 UTC
+**Última atualização:** 27/10/2026 14:27 UTC
 
 ---
 
@@ -14,9 +14,9 @@
 | Fabi | 57 |
 | Arthur Dias | 52 |
 | MATEUS FREITAS GOMES | 5 |
+| Mateus5218 | 5 |
 | ARTHUR DIAS DE MORAIS MACHADO | 4 |
 | Fabiane Jennyfer | 1 |
-| Mateus5218 | 1 |
 | RAUL TEOTONIO SOARES SILVA | 1 |
 | mateusfgomes6452 | 1 |
 
