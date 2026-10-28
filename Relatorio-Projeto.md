@@ -1,7 +1,7 @@
 # Relatório do Projeto e Contribuições
 
 **Project:** [@mateusfgomes6452's untitled project](https://github.com/users/mateusfgomes6452/projects/2)  
-**Última atualização:** 27/10/2026 14:27 UTC
+**Última atualização:** 28/10/2026 14:42 UTC
 
 ---
 
@@ -27,9 +27,9 @@
 ### mateusfgomes6452 (@mateusfgomes6452)
 
  - **Total de Commits no Git:** 1
- - **Issues atribuídas:** 132
+ - **Issues atribuídas:** 133
  - **Issues concluídas:** 132
- - **Issues pendentes:** 0
+ - **Issues pendentes:** 1
 
 #### Issues concluídas
 
@@ -165,6 +165,10 @@
 - [#759 — [Sonar] Remove this assignment of "instancia".](https://github.com/mateusfgomes6452/ProjetoP3/issues/759)
 - [#784 — [Sonar] Explicitly specify the time zone by passing a ZoneId or a Clock to the .now() method.](https://github.com/mateusfgomes6452/ProjetoP3/issues/784)
 - [#789 — [Sonar] Make this final field static too.](https://github.com/mateusfgomes6452/ProjetoP3/issues/789)
+
+#### Issues pendentes
+
+- [#809 — [Sonar] Rename this constant name to match the regular expression '^[A-Z][A-Z0-9]*(_[A-Z0-9]+)*$'.](https://github.com/mateusfgomes6452/ProjetoP3/issues/809)
 
 ---
 
@@ -606,8 +610,8 @@
 ⚠️ *Aviso: Nenhum commit registrado no repositório por este membro.*
 
  - **Issues atribuídas:** 132
- - **Issues concluídas:** 124
- - **Issues pendentes:** 8
+ - **Issues concluídas:** 127
+ - **Issues pendentes:** 5
 
 #### Issues concluídas
 
@@ -733,8 +737,11 @@
 - [#720 — [Sonar] Make this private field "final", it is never reassigned.](https://github.com/mateusfgomes6452/ProjetoP3/issues/720)
 - [#725 — [Sonar] Make this private field "final", it is never reassigned.](https://github.com/mateusfgomes6452/ProjetoP3/issues/725)
 - [#734 — [Sonar] Remove this unused import 'java.util.stream.Collectors'.](https://github.com/mateusfgomes6452/ProjetoP3/issues/734)
+- [#748 — [Sonar] Define a constant instead of duplicating this literal "categoria" 3 times.](https://github.com/mateusfgomes6452/ProjetoP3/issues/748)
 - [#753 — [Sonar] Remove this unused import 'javafx.scene.control.Alert'.](https://github.com/mateusfgomes6452/ProjetoP3/issues/753)
 - [#758 — [Sonar] Remove this useless assignment to local variable "sistema".](https://github.com/mateusfgomes6452/ProjetoP3/issues/758)
+- [#788 — [Sonar] Make this final field static too.](https://github.com/mateusfgomes6452/ProjetoP3/issues/788)
+- [#803 — [Sonar] Remove duplicates in this character class.](https://github.com/mateusfgomes6452/ProjetoP3/issues/803)
 
 #### Issues pendentes
 
@@ -742,10 +749,7 @@
 - [#503 — [Sonar] Constructor has 8 parameters, which is greater than 7 authorized.](https://github.com/mateusfgomes6452/ProjetoP3/issues/503)
 - [#518 — [Sonar] Replace this use of System.out by a logger.](https://github.com/mateusfgomes6452/ProjetoP3/issues/518)
 - [#645 — [Sonar] Define a constant instead of duplicating this literal "filter-active" 3 times.](https://github.com/mateusfgomes6452/ProjetoP3/issues/645)
-- [#748 — [Sonar] Define a constant instead of duplicating this literal "categoria" 3 times.](https://github.com/mateusfgomes6452/ProjetoP3/issues/748)
 - [#783 — [Sonar] Refactor this method to reduce its Cognitive Complexity from 16 to the 15 allowed.](https://github.com/mateusfgomes6452/ProjetoP3/issues/783)
-- [#788 — [Sonar] Make this final field static too.](https://github.com/mateusfgomes6452/ProjetoP3/issues/788)
-- [#803 — [Sonar] Remove duplicates in this character class.](https://github.com/mateusfgomes6452/ProjetoP3/issues/803)
 
 ---
 
