@@ -1,7 +1,7 @@
 # Relatório do Projeto e Contribuições
 
 **Project:** [@mateusfgomes6452's untitled project](https://github.com/users/mateusfgomes6452/projects/2)  
-**Última atualização:** 16/11/2026 00:54 UTC
+**Última atualização:** 16/11/2026 17:41 UTC
 
 ---
 
@@ -10,7 +10,7 @@
 | Contribuidor | Total de Commits |
 | :--- | :--- |
 | Raul Teotônio Soares Silva | 97 |
-| Fabi | 64 |
+| Fabi | 67 |
 | Mateus6452 | 58 |
 | Arthur Dias | 52 |
 | MATEUS FREITAS GOMES | 5 |
@@ -28,8 +28,8 @@
 
  - **Total de Commits no Git:** 1
  - **Issues atribuídas:** 133
- - **Issues concluídas:** 132
- - **Issues pendentes:** 1
+ - **Issues concluídas:** 133
+ - **Issues pendentes:** 0
 
 #### Issues concluídas
 
@@ -165,9 +165,6 @@
 - [#759 — [Sonar] Remove this assignment of "instancia".](https://github.com/mateusfgomes6452/ProjetoP3/issues/759)
 - [#784 — [Sonar] Explicitly specify the time zone by passing a ZoneId or a Clock to the .now() method.](https://github.com/mateusfgomes6452/ProjetoP3/issues/784)
 - [#789 — [Sonar] Make this final field static too.](https://github.com/mateusfgomes6452/ProjetoP3/issues/789)
-
-#### Issues pendentes
-
 - [#809 — [Sonar] Rename this constant name to match the regular expression '^[A-Z][A-Z0-9]*(_[A-Z0-9]+)*$'.](https://github.com/mateusfgomes6452/ProjetoP3/issues/809)
 
 ---
@@ -175,9 +172,9 @@
 ### Fabiane Jennyfer (@FabJMA)
 
  - **Total de Commits no Git:** 1
- - **Issues atribuídas:** 132
+ - **Issues atribuídas:** 133
  - **Issues concluídas:** 132
- - **Issues pendentes:** 0
+ - **Issues pendentes:** 1
 
 #### Issues concluídas
 
@@ -314,14 +311,18 @@
 - [#785 — [Sonar] Define a constant instead of duplicating this literal "filter-active" 3 times.](https://github.com/mateusfgomes6452/ProjetoP3/issues/785)
 - [#790 — [Sonar] Remove this unused import 'facade.SistemaFacade'.](https://github.com/mateusfgomes6452/ProjetoP3/issues/790)
 
+#### Issues pendentes
+
+- [#813 — [Sonar] This block of commented-out lines of code should be removed.](https://github.com/mateusfgomes6452/ProjetoP3/issues/813)
+
 ---
 
 ### Arthur Machado (@diasmarthur)
 
  - **Total de Commits no Git:** 52
- - **Issues atribuídas:** 132
+ - **Issues atribuídas:** 133
  - **Issues concluídas:** 132
- - **Issues pendentes:** 0
+ - **Issues pendentes:** 1
 
 #### Issues concluídas
 
@@ -457,6 +458,10 @@
 - [#781 — [Sonar] Refactor this method to reduce its Cognitive Complexity from 21 to the 15 allowed.](https://github.com/mateusfgomes6452/ProjetoP3/issues/781)
 - [#786 — [Sonar] Make this final field static too.](https://github.com/mateusfgomes6452/ProjetoP3/issues/786)
 - [#794 — [Sonar] Remove this unused private "cadastrarNovoUsuario" method.](https://github.com/mateusfgomes6452/ProjetoP3/issues/794)
+
+#### Issues pendentes
+
+- [#814 — [Sonar] This block of commented-out lines of code should be removed.](https://github.com/mateusfgomes6452/ProjetoP3/issues/814)
 
 ---
 
@@ -610,8 +615,8 @@
 ⚠️ *Aviso: Nenhum commit registrado no repositório por este membro.*
 
  - **Issues atribuídas:** 132
- - **Issues concluídas:** 127
- - **Issues pendentes:** 5
+ - **Issues concluídas:** 132
+ - **Issues pendentes:** 0
 
 #### Issues concluídas
 
@@ -708,18 +713,22 @@
 - [#458 — [Sonar] Use concise character class syntax '\\d' instead of '[0-9]'.](https://github.com/mateusfgomes6452/ProjetoP3/issues/458)
 - [#463 — [Sonar] Remove this expression which always evaluates to "true"](https://github.com/mateusfgomes6452/ProjetoP3/issues/463)
 - [#468 — [Sonar] Use concise character class syntax '\\d' instead of '[0-9]'.](https://github.com/mateusfgomes6452/ProjetoP3/issues/468)
+- [#473 — [Sonar] Replace this use of System.out by a logger.](https://github.com/mateusfgomes6452/ProjetoP3/issues/473)
 - [#478 — [Sonar] Replace this use of System.out by a logger.](https://github.com/mateusfgomes6452/ProjetoP3/issues/478)
 - [#483 — [Sonar] Replace this use of System.out by a logger.](https://github.com/mateusfgomes6452/ProjetoP3/issues/483)
 - [#488 — [Sonar] Explicitly specify the time zone by passing a ZoneId or a Clock to the .now() method.](https://github.com/mateusfgomes6452/ProjetoP3/issues/488)
 - [#493 — [Sonar] Replace this use of System.out by a logger.](https://github.com/mateusfgomes6452/ProjetoP3/issues/493)
 - [#498 — [Sonar] Replace this use of System.out by a logger.](https://github.com/mateusfgomes6452/ProjetoP3/issues/498)
+- [#503 — [Sonar] Constructor has 8 parameters, which is greater than 7 authorized.](https://github.com/mateusfgomes6452/ProjetoP3/issues/503)
 - [#508 — [Sonar] Replace this use of System.out by a logger.](https://github.com/mateusfgomes6452/ProjetoP3/issues/508)
 - [#513 — [Sonar] Replace this use of System.out by a logger.](https://github.com/mateusfgomes6452/ProjetoP3/issues/513)
+- [#518 — [Sonar] Replace this use of System.out by a logger.](https://github.com/mateusfgomes6452/ProjetoP3/issues/518)
 - [#580 — [Sonar] Use a stream instead of this loop.](https://github.com/mateusfgomes6452/ProjetoP3/issues/580)
 - [#596 — [Sonar] Define a constant instead of duplicating this literal "NOME_B: " 3 times.](https://github.com/mateusfgomes6452/ProjetoP3/issues/596)
 - [#630 — [Sonar] Rename field "cnpj" to prevent any misunderstanding/clash with field "CNPJ".](https://github.com/mateusfgomes6452/ProjetoP3/issues/630)
 - [#635 — [Sonar] Refactor this method to reduce its Cognitive Complexity from 16 to the 15 allowed.](https://github.com/mateusfgomes6452/ProjetoP3/issues/635)
 - [#640 — [Sonar] Replace this usage of 'Stream.collect(Collectors.toList())' with 'Stream.toList()' and ensure that the list is unmodified.](https://github.com/mateusfgomes6452/ProjetoP3/issues/640)
+- [#645 — [Sonar] Define a constant instead of duplicating this literal "filter-active" 3 times.](https://github.com/mateusfgomes6452/ProjetoP3/issues/645)
 - [#650 — [Sonar] Make this private field "final", it is never reassigned.](https://github.com/mateusfgomes6452/ProjetoP3/issues/650)
 - [#655 — [Sonar] Make this private field "final", it is never reassigned.](https://github.com/mateusfgomes6452/ProjetoP3/issues/655)
 - [#660 — [Sonar] Make this private field "final", it is never reassigned.](https://github.com/mateusfgomes6452/ProjetoP3/issues/660)
@@ -740,16 +749,9 @@
 - [#748 — [Sonar] Define a constant instead of duplicating this literal "categoria" 3 times.](https://github.com/mateusfgomes6452/ProjetoP3/issues/748)
 - [#753 — [Sonar] Remove this unused import 'javafx.scene.control.Alert'.](https://github.com/mateusfgomes6452/ProjetoP3/issues/753)
 - [#758 — [Sonar] Remove this useless assignment to local variable "sistema".](https://github.com/mateusfgomes6452/ProjetoP3/issues/758)
+- [#783 — [Sonar] Refactor this method to reduce its Cognitive Complexity from 16 to the 15 allowed.](https://github.com/mateusfgomes6452/ProjetoP3/issues/783)
 - [#788 — [Sonar] Make this final field static too.](https://github.com/mateusfgomes6452/ProjetoP3/issues/788)
 - [#803 — [Sonar] Remove duplicates in this character class.](https://github.com/mateusfgomes6452/ProjetoP3/issues/803)
-
-#### Issues pendentes
-
-- [#473 — [Sonar] Replace this use of System.out by a logger.](https://github.com/mateusfgomes6452/ProjetoP3/issues/473)
-- [#503 — [Sonar] Constructor has 8 parameters, which is greater than 7 authorized.](https://github.com/mateusfgomes6452/ProjetoP3/issues/503)
-- [#518 — [Sonar] Replace this use of System.out by a logger.](https://github.com/mateusfgomes6452/ProjetoP3/issues/518)
-- [#645 — [Sonar] Define a constant instead of duplicating this literal "filter-active" 3 times.](https://github.com/mateusfgomes6452/ProjetoP3/issues/645)
-- [#783 — [Sonar] Refactor this method to reduce its Cognitive Complexity from 16 to the 15 allowed.](https://github.com/mateusfgomes6452/ProjetoP3/issues/783)
 
 ---
 
