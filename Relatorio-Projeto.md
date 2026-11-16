@@ -1,7 +1,7 @@
 # Relatório do Projeto e Contribuições
 
 **Project:** [@mateusfgomes6452's untitled project](https://github.com/users/mateusfgomes6452/projects/2)  
-**Última atualização:** 15/11/2026 15:08 UTC
+**Última atualização:** 16/11/2026 00:52 UTC
 
 ---
 
@@ -10,8 +10,8 @@
 | Contribuidor | Total de Commits |
 | :--- | :--- |
 | Raul Teotônio Soares Silva | 97 |
+| Fabi | 64 |
 | Mateus6452 | 58 |
-| Fabi | 57 |
 | Arthur Dias | 52 |
 | MATEUS FREITAS GOMES | 5 |
 | Mateus5218 | 5 |
