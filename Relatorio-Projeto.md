@@ -1,7 +1,7 @@
 # Relatório do Projeto e Contribuições
 
 **Project:** [@mateusfgomes6452's untitled project](https://github.com/users/mateusfgomes6452/projects/2)  
-**Última atualização:** 18/11/2026 16:50 UTC
+**Última atualização:** 08/12/2026 00:46 UTC
 
 ---
 
@@ -9,11 +9,11 @@
 
 | Contribuidor | Total de Commits |
 | :--- | :--- |
-| Raul Teotônio Soares Silva | 97 |
-| Fabi | 69 |
-| Mateus6452 | 58 |
-| Arthur Dias | 52 |
-| Mateus5218 | 9 |
+| Raul Teotônio Soares Silva | 127 |
+| Fabi | 109 |
+| Arthur Dias | 102 |
+| Mateus6452 | 69 |
+| Mateus5218 | 24 |
 | MATEUS FREITAS GOMES | 5 |
 | ARTHUR DIAS DE MORAIS MACHADO | 4 |
 | Fabiane Jennyfer | 1 |
@@ -27,8 +27,8 @@
 ### mateusfgomes6452 (@mateusfgomes6452)
 
  - **Total de Commits no Git:** 1
- - **Issues atribuídas:** 133
- - **Issues concluídas:** 133
+ - **Issues atribuídas:** 134
+ - **Issues concluídas:** 134
  - **Issues pendentes:** 0
 
 #### Issues concluídas
@@ -166,15 +166,16 @@
 - [#784 — [Sonar] Explicitly specify the time zone by passing a ZoneId or a Clock to the .now() method.](https://github.com/mateusfgomes6452/ProjetoP3/issues/784)
 - [#789 — [Sonar] Make this final field static too.](https://github.com/mateusfgomes6452/ProjetoP3/issues/789)
 - [#809 — [Sonar] Rename this constant name to match the regular expression '^[A-Z][A-Z0-9]*(_[A-Z0-9]+)*$'.](https://github.com/mateusfgomes6452/ProjetoP3/issues/809)
+- [#832 — [Sonar] Complete the task associated to this TODO comment.](https://github.com/mateusfgomes6452/ProjetoP3/issues/832)
 
 ---
 
 ### Fabiane Jennyfer (@FabJMA)
 
  - **Total de Commits no Git:** 1
- - **Issues atribuídas:** 133
- - **Issues concluídas:** 132
- - **Issues pendentes:** 1
+ - **Issues atribuídas:** 134
+ - **Issues concluídas:** 134
+ - **Issues pendentes:** 0
 
 #### Issues concluídas
 
@@ -310,19 +311,17 @@
 - [#760 — [Sonar] Refactor this method to reduce its Cognitive Complexity from 16 to the 15 allowed.](https://github.com/mateusfgomes6452/ProjetoP3/issues/760)
 - [#785 — [Sonar] Define a constant instead of duplicating this literal "filter-active" 3 times.](https://github.com/mateusfgomes6452/ProjetoP3/issues/785)
 - [#790 — [Sonar] Remove this unused import 'facade.SistemaFacade'.](https://github.com/mateusfgomes6452/ProjetoP3/issues/790)
-
-#### Issues pendentes
-
 - [#813 — [Sonar] This block of commented-out lines of code should be removed.](https://github.com/mateusfgomes6452/ProjetoP3/issues/813)
+- [#833 — [Sonar] Strings and Boxed types should be compared using "equals()".](https://github.com/mateusfgomes6452/ProjetoP3/issues/833)
 
 ---
 
 ### Arthur Machado (@diasmarthur)
 
- - **Total de Commits no Git:** 52
+ - **Total de Commits no Git:** 102
  - **Issues atribuídas:** 133
- - **Issues concluídas:** 132
- - **Issues pendentes:** 1
+ - **Issues concluídas:** 133
+ - **Issues pendentes:** 0
 
 #### Issues concluídas
 
@@ -458,18 +457,15 @@
 - [#781 — [Sonar] Refactor this method to reduce its Cognitive Complexity from 21 to the 15 allowed.](https://github.com/mateusfgomes6452/ProjetoP3/issues/781)
 - [#786 — [Sonar] Make this final field static too.](https://github.com/mateusfgomes6452/ProjetoP3/issues/786)
 - [#794 — [Sonar] Remove this unused private "cadastrarNovoUsuario" method.](https://github.com/mateusfgomes6452/ProjetoP3/issues/794)
-
-#### Issues pendentes
-
 - [#814 — [Sonar] This block of commented-out lines of code should be removed.](https://github.com/mateusfgomes6452/ProjetoP3/issues/814)
 
 ---
 
 ### Raul Teotônio Soares Silva (@raullteoss)
 
- - **Total de Commits no Git:** 97
- - **Issues atribuídas:** 132
- - **Issues concluídas:** 132
+ - **Total de Commits no Git:** 127
+ - **Issues atribuídas:** 133
+ - **Issues concluídas:** 133
  - **Issues pendentes:** 0
 
 #### Issues concluídas
@@ -606,6 +602,7 @@
 - [#782 — [Sonar] Refactor this method to reduce its Cognitive Complexity from 17 to the 15 allowed.](https://github.com/mateusfgomes6452/ProjetoP3/issues/782)
 - [#787 — [Sonar] Make this final field static too.](https://github.com/mateusfgomes6452/ProjetoP3/issues/787)
 - [#795 — [Sonar] Remove this unused private "atualizarUsuarioExistente" method.](https://github.com/mateusfgomes6452/ProjetoP3/issues/795)
+- [#830 — [Sonar] Complete the task associated to this TODO comment.](https://github.com/mateusfgomes6452/ProjetoP3/issues/830)
 
 ---
 
@@ -614,8 +611,8 @@
  - **Total de Commits no Git:** 0
 ⚠️ *Aviso: Nenhum commit registrado no repositório por este membro.*
 
- - **Issues atribuídas:** 132
- - **Issues concluídas:** 132
+ - **Issues atribuídas:** 133
+ - **Issues concluídas:** 133
  - **Issues pendentes:** 0
 
 #### Issues concluídas
@@ -752,6 +749,7 @@
 - [#783 — [Sonar] Refactor this method to reduce its Cognitive Complexity from 16 to the 15 allowed.](https://github.com/mateusfgomes6452/ProjetoP3/issues/783)
 - [#788 — [Sonar] Make this final field static too.](https://github.com/mateusfgomes6452/ProjetoP3/issues/788)
 - [#803 — [Sonar] Remove duplicates in this character class.](https://github.com/mateusfgomes6452/ProjetoP3/issues/803)
+- [#831 — [Sonar] Complete the task associated to this TODO comment.](https://github.com/mateusfgomes6452/ProjetoP3/issues/831)
 
 ---
 
