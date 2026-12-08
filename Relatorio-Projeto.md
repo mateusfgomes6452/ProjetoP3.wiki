@@ -1,7 +1,7 @@
 # Relatório do Projeto e Contribuições
 
 **Project:** [@mateusfgomes6452's untitled project](https://github.com/users/mateusfgomes6452/projects/2)  
-**Última atualização:** 08/12/2026 01:59 UTC
+**Última atualização:** 08/12/2026 11:12 UTC
 
 ---
 
@@ -10,7 +10,7 @@
 | Contribuidor | Total de Commits |
 | :--- | :--- |
 | Raul Teotônio Soares Silva | 127 |
-| Fabi | 113 |
+| Fabi | 117 |
 | Arthur Dias | 102 |
 | Mateus6452 | 72 |
 | Mateus5218 | 24 |
@@ -319,9 +319,9 @@
 ### Arthur Machado (@diasmarthur)
 
  - **Total de Commits no Git:** 102
- - **Issues atribuídas:** 133
+ - **Issues atribuídas:** 134
  - **Issues concluídas:** 133
- - **Issues pendentes:** 0
+ - **Issues pendentes:** 1
 
 #### Issues concluídas
 
@@ -459,14 +459,18 @@
 - [#794 — [Sonar] Remove this unused private "cadastrarNovoUsuario" method.](https://github.com/mateusfgomes6452/ProjetoP3/issues/794)
 - [#814 — [Sonar] This block of commented-out lines of code should be removed.](https://github.com/mateusfgomes6452/ProjetoP3/issues/814)
 
+#### Issues pendentes
+
+- [#847 — [Sonar] Define a constant instead of duplicating this literal "Retirada" 3 times.](https://github.com/mateusfgomes6452/ProjetoP3/issues/847)
+
 ---
 
 ### Raul Teotônio Soares Silva (@raullteoss)
 
  - **Total de Commits no Git:** 127
- - **Issues atribuídas:** 133
+ - **Issues atribuídas:** 134
  - **Issues concluídas:** 133
- - **Issues pendentes:** 0
+ - **Issues pendentes:** 1
 
 #### Issues concluídas
 
@@ -603,6 +607,10 @@
 - [#787 — [Sonar] Make this final field static too.](https://github.com/mateusfgomes6452/ProjetoP3/issues/787)
 - [#795 — [Sonar] Remove this unused private "atualizarUsuarioExistente" method.](https://github.com/mateusfgomes6452/ProjetoP3/issues/795)
 - [#830 — [Sonar] Complete the task associated to this TODO comment.](https://github.com/mateusfgomes6452/ProjetoP3/issues/830)
+
+#### Issues pendentes
+
+- [#848 — [Sonar] Method has 8 parameters, which is greater than 7 authorized.](https://github.com/mateusfgomes6452/ProjetoP3/issues/848)
 
 ---
 
